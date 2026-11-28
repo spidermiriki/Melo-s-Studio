@@ -10811,6 +10811,18 @@
   },
   {
     "id": 850,
+    "title": "Street Fighter",
+    "year": 2026,
+    "note": 1,
+    "genre": "",
+    "director": "",
+    "cover": "https://a.ltrbxd.com/resized/film-poster/1/0/4/0/2/9/0/1040290-street-fighter-2026-0-1000-0-1500-crop.jpg?v=5cc9002644",
+    "review": "Bien que je préfère mortal kombat j’ai toujours apprécié la license qu’est street fighter, ayant tryhard bon nombre de jeux, je ne pouvais qu’essayer de le regarderEt comme je m’y attendais ce fut ignoble Le cliché du Blockbuster hollywoodien, des vannes de merde, le personnage de ken que j’aime bien de base complètement mal foutu, trop d’intrigue pour peu de développement de chacune, c’est juste le bâclage d’un brainstorming sur l’histoire de street fighter autant faire en plusieurs films que de pomper une pompe a thune aussi pourrie Les seuls points positifs sont les musiques qui ne sont meme pas originales au final car elles viennent du jeu c’est comme dire que le film michael jackson a de bon sons",
+    "like": false,
+    "watchedDate": "2026-11-28"
+  },
+  {
+    "id": 851,
     "title": "Into the Deep",
     "year": 2025,
     "note": 0.5,
@@ -10821,7 +10833,7 @@
     "like": false
   },
   {
-    "id": 851,
+    "id": 852,
     "title": "Atoman",
     "year": 2025,
     "note": 0.5,
@@ -10832,7 +10844,7 @@
     "like": false
   },
   {
-    "id": 852,
+    "id": 853,
     "title": "Deathstalker",
     "year": 2025,
     "note": 0.5,
@@ -10844,7 +10856,7 @@
     "watchedDate": "2026-02-16"
   },
   {
-    "id": 853,
+    "id": 854,
     "title": "Zack Snyder's Justice League",
     "year": 2021,
     "note": 0.5,
@@ -10857,7 +10869,7 @@
     "letterboxdUri": "https://boxd.it/tLOk"
   },
   {
-    "id": 854,
+    "id": 855,
     "title": "Thor",
     "year": 2011,
     "note": 0.5,
@@ -10870,7 +10882,7 @@
     "letterboxdUri": "https://boxd.it/1WQU"
   },
   {
-    "id": 855,
+    "id": 856,
     "title": "Thor: The Dark World",
     "year": 2013,
     "note": 0.5,
@@ -10883,7 +10895,7 @@
     "letterboxdUri": "https://boxd.it/2DqA"
   },
   {
-    "id": 856,
+    "id": 857,
     "title": "Thor: Love and Thunder",
     "year": 2022,
     "note": 0.5,
